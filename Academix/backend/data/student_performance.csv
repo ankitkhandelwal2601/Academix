@@ -1,0 +1,201 @@
+student_id,subject,topic,quiz_score,assignment_score,exam_score,attempt_count,avg_score,weak_label
+1,algorithms,Searching and Hashing,72.0,73.5,69.3,8,71.6,0
+1,mathematics,Probability and Statistics,78.9,75.4,80.7,5,78.3,0
+1,programming,Functions and Recursion,59.5,52.9,62.1,4,58.2,0
+1,operating-systems,Process Scheduling,64.8,62.4,71.9,4,66.4,0
+1,computer-networks,Routing and Congestion Control,54.2,58.6,57.8,8,56.9,0
+2,algorithms,Searching and Hashing,85.6,79.4,75.7,3,80.2,0
+2,computer-networks,IP Addressing and Subnetting,62.8,63.2,62.2,7,62.7,0
+2,operating-systems,Memory Management,64.7,65.2,68.5,7,66.1,0
+2,algorithms,Sorting Algorithms,79.4,76.4,77.5,7,77.8,0
+2,mathematics,Linear Algebra,51.6,50.9,50.0,6,50.8,0
+3,algorithms,Dynamic Programming,56.7,57.3,57.7,7,57.2,0
+3,dbms,ER Modeling,58.3,65.0,59.7,8,61.0,0
+3,programming,Functions and Recursion,42.2,49.3,47.5,7,46.3,1
+3,operating-systems,Deadlocks and Synchronization,56.9,59.8,62.2,4,59.6,0
+3,mathematics,Probability and Statistics,59.4,60.9,60.8,4,60.4,0
+4,mathematics,Probability and Statistics,51.4,49.8,51.5,6,50.9,0
+4,algorithms,Searching and Hashing,27.1,27.8,29.4,3,28.1,1
+4,operating-systems,Process Scheduling,34.3,42.7,34.4,8,37.1,1
+4,programming,Object-Oriented Programming,48.0,51.6,47.9,4,49.2,1
+4,operating-systems,Deadlocks and Synchronization,39.0,49.8,48.9,8,45.9,1
+5,mathematics,Calculus,74.5,70.6,76.6,6,73.9,0
+5,mathematics,Probability and Statistics,62.7,60.1,57.7,6,60.2,0
+5,computer-networks,IP Addressing and Subnetting,38.6,37.2,39.8,1,38.5,1
+5,programming,Variables and Control Flow,49.1,44.8,38.6,4,44.2,1
+5,algorithms,Graph Algorithms,55.0,60.8,65.4,4,60.4,0
+6,mathematics,Calculus,67.0,73.0,68.5,5,69.5,0
+6,computer-networks,Routing and Congestion Control,55.0,51.8,57.8,1,54.9,0
+6,programming,Object-Oriented Programming,79.4,71.3,75.5,3,75.4,0
+6,mathematics,Discrete Mathematics,50.9,52.0,53.2,5,52.0,0
+6,operating-systems,Process Management,69.8,61.1,70.2,3,67.0,0
+7,computer-networks,Routing and Congestion Control,42.7,50.0,57.0,1,49.9,1
+7,mathematics,Discrete Mathematics,62.4,64.4,69.5,1,65.4,0
+7,dbms,SQL Queries,68.8,65.4,71.0,7,68.4,0
+7,operating-systems,Process Management,69.1,68.4,83.5,1,73.7,0
+7,algorithms,Dynamic Programming,57.7,66.9,54.1,7,59.6,0
+8,mathematics,Calculus,70.0,72.8,59.3,1,67.4,0
+8,algorithms,Graph Algorithms,38.8,36.9,38.6,7,38.1,1
+8,computer-networks,Routing and Congestion Control,46.0,52.8,50.2,7,49.7,1
+8,computer-networks,OSI and TCP/IP Models,57.2,54.9,58.9,5,57.0,0
+8,dbms,Transactions and Concurrency,35.4,37.7,37.4,3,36.8,1
+9,computer-networks,OSI and TCP/IP Models,42.6,47.0,51.5,8,47.0,1
+9,mathematics,Probability and Statistics,55.2,55.6,48.1,3,53.0,0
+9,programming,Functions and Recursion,33.5,31.8,35.7,5,33.7,1
+9,operating-systems,Memory Management,15.9,33.9,16.8,8,22.2,1
+9,programming,Variables and Control Flow,85.7,65.3,69.3,6,73.4,0
+10,algorithms,Dynamic Programming,56.4,50.1,55.8,2,54.1,0
+10,computer-networks,IP Addressing and Subnetting,65.3,61.3,66.5,5,64.4,0
+10,dbms,Transactions and Concurrency,64.1,62.6,62.3,6,63.0,0
+10,algorithms,Graph Algorithms,55.1,53.1,64.0,6,57.4,0
+10,programming,Object-Oriented Programming,66.8,65.1,76.6,5,69.5,0
+11,computer-networks,Routing and Congestion Control,56.3,55.2,53.5,8,55.0,0
+11,mathematics,Linear Algebra,63.4,65.4,72.0,7,66.9,0
+11,operating-systems,Deadlocks and Synchronization,58.2,58.8,55.5,4,57.5,0
+11,programming,Functions and Recursion,49.8,56.7,40.4,5,49.0,1
+11,algorithms,Sorting Algorithms,68.1,63.1,66.7,3,66.0,0
+12,operating-systems,Process Scheduling,88.7,83.1,84.9,7,85.6,0
+12,computer-networks,TCP and UDP,78.2,67.3,77.1,5,74.2,0
+12,mathematics,Calculus,92.8,90.7,96.0,7,93.2,0
+12,algorithms,Dynamic Programming,73.6,81.2,75.6,2,76.8,0
+12,computer-networks,Routing and Congestion Control,92.5,85.8,84.2,7,87.5,0
+13,operating-systems,Process Management,63.1,76.1,74.9,5,71.4,0
+13,programming,Arrays and Strings,80.7,62.3,69.6,7,70.9,0
+13,algorithms,Dynamic Programming,48.0,42.5,44.9,1,45.1,1
+13,operating-systems,Memory Management,54.8,56.1,51.9,7,54.3,0
+13,programming,Functions and Recursion,60.8,64.4,64.4,7,63.2,0
+14,computer-networks,IP Addressing and Subnetting,60.2,63.4,59.2,5,60.9,0
+14,mathematics,Discrete Mathematics,78.9,78.9,77.4,3,78.4,0
+14,operating-systems,Process Management,61.3,79.3,69.0,7,69.9,0
+14,programming,Arrays and Strings,81.0,66.4,68.2,8,71.9,0
+14,computer-networks,Routing and Congestion Control,55.6,56.0,54.8,4,55.5,0
+15,computer-networks,OSI and TCP/IP Models,53.4,50.7,52.3,1,52.1,0
+15,dbms,Transactions and Concurrency,28.3,30.2,33.3,1,30.6,1
+15,programming,Variables and Control Flow,52.1,52.8,57.6,8,54.2,1
+15,algorithms,Graph Algorithms,9.8,8.9,4.6,2,7.8,1
+15,algorithms,Sorting Algorithms,54.3,56.7,61.2,1,57.4,0
+16,programming,Functions and Recursion,77.3,78.5,74.1,6,76.6,0
+16,dbms,ER Modeling,75.9,81.7,86.3,6,81.3,0
+16,programming,Variables and Control Flow,85.3,92.9,89.9,5,89.4,0
+16,mathematics,Discrete Mathematics,60.9,53.3,53.6,4,55.9,0
+16,mathematics,Linear Algebra,76.2,73.1,75.7,8,75.0,0
+17,computer-networks,Routing and Congestion Control,74.1,71.6,74.0,6,73.2,0
+17,dbms,ER Modeling,100.0,92.9,93.4,1,95.4,0
+17,dbms,Normalization,54.3,52.5,54.2,3,53.7,0
+17,mathematics,Discrete Mathematics,44.8,42.4,47.1,8,44.8,1
+17,mathematics,Calculus,79.8,75.7,65.3,1,73.6,0
+18,operating-systems,Memory Management,65.8,71.5,84.5,7,73.9,0
+18,algorithms,Dynamic Programming,70.3,63.6,66.0,7,66.6,0
+18,mathematics,Calculus,67.3,73.3,66.9,5,69.2,0
+18,operating-systems,Process Management,85.0,81.4,78.1,5,81.5,0
+18,algorithms,Graph Algorithms,62.5,48.6,56.1,3,55.7,0
+19,mathematics,Linear Algebra,1.8,16.6,6.7,1,8.4,1
+19,mathematics,Probability and Statistics,30.9,20.7,27.0,8,26.2,1
+19,computer-networks,IP Addressing and Subnetting,37.2,35.0,36.6,6,36.3,1
+19,algorithms,Dynamic Programming,25.7,29.4,16.4,2,23.8,1
+19,operating-systems,Memory Management,40.5,48.5,39.3,7,42.8,1
+20,operating-systems,Deadlocks and Synchronization,74.1,64.1,75.1,2,71.1,0
+20,mathematics,Calculus,88.7,71.0,79.1,3,79.6,0
+20,computer-networks,OSI and TCP/IP Models,81.3,79.2,78.8,2,79.8,0
+20,mathematics,Probability and Statistics,81.8,75.7,84.3,8,80.6,0
+20,programming,Variables and Control Flow,95.0,93.7,100.0,3,96.2,0
+21,mathematics,Linear Algebra,51.2,55.3,57.3,4,54.6,0
+21,dbms,Normalization,51.5,59.8,59.0,3,56.8,0
+21,operating-systems,Process Scheduling,57.0,55.2,47.0,1,53.1,0
+21,computer-networks,Routing and Congestion Control,55.4,49.6,55.1,6,53.4,0
+21,programming,Functions and Recursion,80.4,72.9,76.0,8,76.4,0
+22,operating-systems,Process Scheduling,12.3,17.7,24.6,6,18.2,1
+22,algorithms,Sorting Algorithms,23.3,31.1,13.8,3,22.7,1
+22,computer-networks,IP Addressing and Subnetting,21.4,28.1,25.2,1,24.9,1
+22,dbms,SQL Queries,13.1,7.6,16.9,2,12.5,1
+22,mathematics,Calculus,30.6,31.7,30.1,5,30.8,1
+23,computer-networks,Routing and Congestion Control,17.9,27.9,25.5,7,23.8,1
+23,programming,Arrays and Strings,45.5,36.1,38.4,8,40.0,1
+23,mathematics,Linear Algebra,34.6,29.5,30.1,5,31.4,1
+23,algorithms,Graph Algorithms,40.8,34.0,54.1,7,43.0,1
+23,programming,Functions and Recursion,24.7,32.8,32.9,7,30.1,1
+24,programming,Arrays and Strings,86.7,84.2,85.2,7,85.4,0
+24,computer-networks,IP Addressing and Subnetting,56.8,66.3,63.5,2,62.2,0
+24,operating-systems,Memory Management,59.9,46.1,54.5,4,53.5,0
+24,computer-networks,OSI and TCP/IP Models,64.2,69.4,74.6,4,69.4,0
+24,programming,Object-Oriented Programming,42.3,37.9,40.7,4,40.3,1
+25,dbms,Transactions and Concurrency,64.1,59.1,56.1,6,59.8,0
+25,operating-systems,Process Management,77.0,87.1,77.3,3,80.5,0
+25,algorithms,Graph Algorithms,57.3,56.3,59.4,7,57.7,0
+25,dbms,ER Modeling,59.5,59.2,65.6,3,61.4,0
+25,algorithms,Searching and Hashing,60.1,63.8,61.0,1,61.6,0
+26,computer-networks,OSI and TCP/IP Models,71.2,77.7,71.0,1,73.3,0
+26,algorithms,Sorting Algorithms,70.7,76.3,66.1,4,71.0,0
+26,programming,Functions and Recursion,79.8,84.2,80.8,2,81.6,0
+26,dbms,Transactions and Concurrency,71.2,76.3,75.3,3,74.3,0
+26,computer-networks,TCP and UDP,63.1,57.9,54.6,4,58.5,0
+27,dbms,Normalization,61.3,51.8,51.9,2,55.0,0
+27,dbms,ER Modeling,71.4,73.9,70.2,1,71.8,0
+27,algorithms,Searching and Hashing,72.1,72.3,60.1,8,68.2,0
+27,dbms,SQL Queries,43.2,44.1,33.1,6,40.1,1
+27,operating-systems,Process Scheduling,66.3,70.6,64.2,7,67.0,0
+28,computer-networks,Routing and Congestion Control,74.3,64.0,72.9,5,70.4,0
+28,dbms,SQL Queries,65.4,69.4,66.4,6,67.1,0
+28,computer-networks,IP Addressing and Subnetting,64.9,54.2,63.6,3,60.9,0
+28,dbms,Normalization,38.8,53.6,53.9,7,48.8,1
+28,algorithms,Dynamic Programming,60.1,53.4,54.4,3,56.0,0
+29,computer-networks,IP Addressing and Subnetting,69.1,64.7,65.9,1,66.6,0
+29,mathematics,Calculus,52.1,47.7,52.4,6,50.7,1
+29,programming,Arrays and Strings,42.7,42.1,31.3,1,38.7,1
+29,programming,Object-Oriented Programming,50.4,50.8,50.6,7,50.6,0
+29,programming,Functions and Recursion,32.8,40.0,40.1,3,37.6,1
+30,computer-networks,IP Addressing and Subnetting,75.1,79.3,75.5,5,76.6,0
+30,dbms,SQL Queries,75.3,71.7,75.0,4,74.0,0
+30,mathematics,Calculus,72.2,81.8,68.8,2,74.3,0
+30,operating-systems,Deadlocks and Synchronization,43.5,53.0,53.0,4,49.8,1
+30,algorithms,Dynamic Programming,72.8,88.1,94.0,5,85.0,0
+31,computer-networks,TCP and UDP,62.9,74.1,64.8,2,67.3,0
+31,algorithms,Sorting Algorithms,69.3,70.4,71.6,3,70.4,0
+31,operating-systems,Deadlocks and Synchronization,45.2,53.6,46.9,5,48.6,1
+31,algorithms,Searching and Hashing,51.9,47.5,48.7,7,49.4,1
+31,computer-networks,Routing and Congestion Control,45.7,33.9,46.9,2,42.2,1
+32,computer-networks,IP Addressing and Subnetting,32.8,31.9,34.6,2,33.1,1
+32,mathematics,Discrete Mathematics,40.0,48.7,45.4,6,44.7,1
+32,programming,Object-Oriented Programming,28.6,27.6,28.1,4,28.1,1
+32,programming,Functions and Recursion,49.1,52.7,42.4,3,48.1,1
+32,operating-systems,Memory Management,32.8,37.5,29.2,8,33.2,1
+33,computer-networks,IP Addressing and Subnetting,29.1,20.5,19.5,3,23.0,1
+33,operating-systems,Memory Management,18.1,27.7,26.3,1,24.0,1
+33,computer-networks,OSI and TCP/IP Models,45.7,59.2,47.7,7,50.9,0
+33,mathematics,Probability and Statistics,14.6,8.8,10.4,6,11.3,1
+33,algorithms,Searching and Hashing,35.4,43.5,44.3,4,41.1,1
+34,dbms,SQL Queries,80.4,82.5,92.7,8,85.2,0
+34,operating-systems,Deadlocks and Synchronization,76.5,73.2,74.8,3,74.8,0
+34,mathematics,Discrete Mathematics,86.4,88.8,82.1,2,85.8,0
+34,dbms,Transactions and Concurrency,76.2,81.6,86.7,4,81.5,0
+34,mathematics,Calculus,94.7,92.7,96.2,1,94.5,0
+35,dbms,ER Modeling,57.1,57.2,49.0,6,54.4,1
+35,mathematics,Calculus,71.8,62.5,76.1,1,70.1,0
+35,operating-systems,Memory Management,72.2,64.8,59.1,7,65.4,0
+35,mathematics,Discrete Mathematics,58.8,52.1,57.7,8,56.2,0
+35,algorithms,Sorting Algorithms,81.5,79.9,80.8,1,80.7,0
+36,mathematics,Probability and Statistics,53.2,53.3,43.3,6,49.9,1
+36,programming,Object-Oriented Programming,71.1,69.3,70.6,8,70.3,0
+36,computer-networks,Routing and Congestion Control,60.9,60.0,66.8,4,62.6,0
+36,operating-systems,Memory Management,82.9,80.5,73.4,8,78.9,0
+36,dbms,Transactions and Concurrency,67.4,67.4,70.9,5,68.6,0
+37,mathematics,Calculus,72.0,77.7,75.8,1,75.2,0
+37,mathematics,Probability and Statistics,56.0,46.3,40.5,7,47.6,1
+37,mathematics,Linear Algebra,51.2,49.6,49.3,2,50.0,0
+37,dbms,Transactions and Concurrency,63.1,62.9,63.4,8,63.1,0
+37,operating-systems,Deadlocks and Synchronization,32.3,23.2,34.3,5,29.9,1
+38,programming,Arrays and Strings,62.6,67.6,59.9,1,63.4,0
+38,algorithms,Graph Algorithms,67.4,59.2,68.9,6,65.2,0
+38,operating-systems,Deadlocks and Synchronization,53.1,52.7,54.3,4,53.4,0
+38,operating-systems,Process Management,68.6,75.5,67.2,8,70.4,0
+38,dbms,Normalization,69.3,50.1,64.4,7,61.3,0
+39,mathematics,Calculus,71.2,62.3,65.2,2,66.2,0
+39,operating-systems,Process Management,61.7,66.6,59.0,6,62.4,0
+39,dbms,SQL Queries,51.8,45.0,48.4,7,48.4,1
+39,dbms,Normalization,67.0,74.4,57.4,3,66.3,0
+39,algorithms,Searching and Hashing,71.8,74.7,72.8,8,73.1,0
+40,operating-systems,Process Scheduling,57.6,61.6,58.5,4,59.2,0
+40,programming,Functions and Recursion,63.1,64.9,59.5,1,62.5,0
+40,dbms,ER Modeling,87.6,85.0,85.0,8,85.9,0
+40,mathematics,Probability and Statistics,63.3,72.2,62.0,8,65.8,0
+40,computer-networks,IP Addressing and Subnetting,80.8,84.0,75.2,7,80.0,0

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "@pages/*": ["src/pages/*"],
+      "@routes/*": ["src/routes/*"],
+      "@utils/*": ["src/utils/*"],
+      "@api-endpoints": ["src/api-endpoints"],
+      "@api-endpoints/*": ["src/api-endpoints/*"]
+    }
+  },
+  "include": ["src"]
+}

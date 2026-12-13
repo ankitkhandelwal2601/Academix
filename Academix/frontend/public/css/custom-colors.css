@@ -1,0 +1,67 @@
+:root {
+  --white: #ffffff;
+  --black: #000000;
+
+  --gray-400: #c4c4c4;
+  --gray-800: #666666;
+
+  /* Raw swatches */
+  --palette-primary-dark: #132131;
+  --palette-secondary-dark: #243049;
+  --palette-primary-blue: #506887;
+  --palette-primary-blue-5: #50688705;
+  --palette-primary-blue-10: #50688710;
+  --palette-primary-blue-20: #50688720;
+  --palette-primary-blue-30: #50688730;
+  --palette-primary-blue-50: #50688750;
+  --palette-accent-blue: #8094b1;
+  --palette-accent-blue-50: #8094b150;
+  --palette-deep-purple: #2c2a49;
+  --palette-muted-lavender: #585a7a;   
+  --palette-soft-mauve: #a497a5;
+  --palette-dusty-rose: #c9aea6;
+  --palette-dusty-rose-10: #c9aea610;
+  --palette-dusty-rose-30: #c9aea630;
+  --palette-dusty-rose-50: #c9aea650;
+  --palette-light-neutral: #e7ddd8;
+  --palette-off-white: #f3f1ee;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-fallback: #808080;
+  --color-success:#00ba00;
+  --color-error: #ff0000;
+  --color-warning: #ffa500;
+  --color-info: #0000ff;
+  --color-success-subtle: #eefff3;
+  --color-error-subtle: #ff00001a;
+  --color-warning-subtle: #ffa5001a;
+  --color-info-subtle: #0000ff1a;
+
+  /* Design-system roles */
+  --color-background-neutral: var(--palette-off-white);
+  --color-background-primary-dark: var(--palette-primary-dark);
+  --color-background-primary: var(--palette-primary-blue);
+  --color-background-secondary: var(--palette-off-white);
+
+  --color-button-primary: var(--palette-primary-blue);
+  --color-button-hover: var(--palette-accent-blue);
+
+  --color-border-white: var(--white);
+  --color-border-black: var(--black);
+  --color-border: var(--palette-primary-blue);
+  --color-border-subtle: var(--palette-primary-blue-10);
+  --color-border-subtle-hover: var(--palette-accent-blue-50);
+  --color-border-hover: var(--palette-accent-blue);
+  --color-border-focused: var(--palette-muted-lavender);
+
+  --color-primary-subtle: var(--palette-primary-blue-30);
+ 
+
+  /* 
+  --color-text-tertiary: var(--gray-600); */
+  --color-text-primary: var(--palette-primary-dark);
+  --color-text-secondary: var(--palette-secondary-dark);
+  --color-text-tertiary: var(--palette-accent-blue);
+  --color-text-placeholder: var(--gray-800);
+}
