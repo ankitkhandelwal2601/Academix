@@ -22,15 +22,15 @@ services:
     buildCommand: npm install && npm run build
     staticPublishPath: dist
     envVars:
-      - key: VITE_APP_API_URL
+      - key: VITE_API_BASE_URL
         fromService: 
-          type:web
-          name:academix-api
-          property:host
+          type: web
+          name: academix-api
+          property: host
     routes:
       - type: rewrite
         source: /api/*
-        destination: https://academix-api.onrender.com/api/*
+        destination: https://academix-api-jhqk.onrender.com/api/*
 
       - type: rewrite
         source: /*
