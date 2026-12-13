@@ -23,10 +23,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_BASE_URL
-        fromService: 
-          type: web
-          name: academix-api
-          property: host
+        value: https://academix-api-jhqk.onrender.com
     routes:
       - type: rewrite
         source: /api/*
