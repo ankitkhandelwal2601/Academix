@@ -68,6 +68,9 @@ const PendingSignupRequests = () => {
   const { user } = useAuth();
   const collegeId = user?.college_id;
 
+  console.log("USER:", user);
+  console.log("COLLEGE ID:", collegeId);
+
   const { data, isPending, isError, error } = usePendingSignups(collegeId);
   const { approveMutation, rejectMutation } =
     useSignupApprovalActions(collegeId);
