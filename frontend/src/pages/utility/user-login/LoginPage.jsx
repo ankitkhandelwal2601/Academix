@@ -61,7 +61,12 @@ const LoginPage = () => {
     setIsSubmitting(true);
     try {
       const { data } = await loginUser(formValues);
-      const user = data.user ?? { role: formValues.role };
+      if(!data || typeof data !== "object" || !data.user?.id) {
+        throw new Error(
+          "Could not reach the Academix API Server",
+        );
+      }
+      const user = data.user;;
       const dashboardPath = getDashboardPathForRole(user.role);
 
       setUser(user);
