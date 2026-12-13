@@ -4,7 +4,6 @@ services:
   - type: web
     name: academix-api
     runtime: python
-    plan: free
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     # Long timeout: the first boot trains the ML models and seeds the database.
