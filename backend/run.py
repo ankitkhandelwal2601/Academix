@@ -73,7 +73,12 @@ def _bootstrap_learning_model():
         print(f"[learning] Model bootstrap skipped: {exc}")
 
 
-if __name__ == "__main__":
+def initialize_app():
+    """Create tables, seed demo data, and load ML models. Safe to run repeatedly.
+
+    Runs on import so that both `python run.py` and `gunicorn run:app`
+    (used on Render) get the database and models ready.
+    """
     init_db()
     seed_college_a()
     seed_demo_users()
@@ -81,4 +86,10 @@ if __name__ == "__main__":
     seed_learning_data()
     _bootstrap_risk_model()
     _bootstrap_learning_model()
+
+
+initialize_app()
+
+
+if __name__ == "__main__":
     app.run(debug=True, port=5000)
